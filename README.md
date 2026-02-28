@@ -11,7 +11,7 @@
 
 Welcome to the Sales Report Dashboard! This dynamic and interactive Power BI dashboard provides insightful visualizations of your sales data, allowing you to gain valuable insights into your business performance. The dashboard comprises various visual elements, each designed to highlight specific aspects of your sales data.
 
-Access the Sales Report Dashboard on [Power BI Service](https://app.powerbi.com/groups/me/reports/a09eecd8-e9ac-42fd-8a19-cf878dd45c1e/ReportSection?experience=power-bi)
+
 
 ## Key Visualizations
 
@@ -60,11 +60,6 @@ Explore the interactivity features, such as drill-downs and tooltips, to delve d
 
 ### Getting Started
 
-To explore the Sales Report Dashboard:
-
-Access on Power BI Service:
-
-Click [here](https://app.powerbi.com/groups/me/reports/a09eecd8-e9ac-42fd-8a19-cf878dd45c1e/ReportSection?experience=power-bi) to access the dashboard on Power BI Service.
 
 Data Connection:
 
@@ -77,7 +72,7 @@ Leverage filters, slicers, and other interactive features to delve deeper into t
 
 ### Feedback and Contributions
 
-I value your feedback and encourage contributions to enhance the Sales Report Dashboard. If you have suggestions, improvements, or encounter any issues, please feel free to raise them in the Issues section or Contact me - gokulraja840@gmail.com
+I value your feedback and encourage contributions to enhance the Sales Report Dashboard. If you have suggestions, improvements, or encounter any issues, please feel free to raise them in the Issues section or Contact me - balagayatri2005@gmail.com
 
 Happy analyzing! 🚀
 
